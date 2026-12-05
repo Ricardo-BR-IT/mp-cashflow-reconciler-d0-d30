@@ -1,0 +1,27 @@
+{
+  "slug": "mp-cashflow-reconciler-d0-d30",
+  "name": "MP-CashFlow-Reconciler-D0-D30",
+  "platform": "mercadopago",
+  "niche": "Mercado Pago Developers & App Store • Financial Reconciliation & Cash Flow Optimization",
+  "pitch_summary": "Automates the reconciliation of net settlement amounts by mapping D+0, D+14, and D+30 liberation schedules against gross transaction data to identify fee discrepancies and anticipated liquidity gaps.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "reconcile_settlement_batch",
+    "calculate_effective_fee_variance",
+    "forecast_liquidity_by_liberation_date"
+  ],
+  "sample_payload": {
+    "merchant_id": "123456789",
+    "settlement_date": "2023-10-27",
+    "expected_net_amount": 5420.5,
+    "liberation_cycle_days": 30,
+    "include_pix_fees": true,
+    "currency": "BRL"
+  },
+  "scopes": [
+    "read",
+    "payments.read",
+    "reports.read"
+  ],
+  "payment_url": "https://buy.stripe.com/bJe4gB3ZT1dM8Og0VJ9MZ2U"
+}
